@@ -17,6 +17,9 @@ public class MainMobil {
         System.out.print("Masukkan Warna Mobil : ");
         String warna = sc.nextLine();
         m1.setWarna(warna);
+        System.out.print("Masukkan Waktu Berkendara(Jam) : ");
+        double waktu = sc.nextDouble();
+        m1.setWaktu(waktu);
         System.out.println("============================");
         m1.displayMessage();
         System.out.println("============================");
