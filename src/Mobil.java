@@ -18,6 +18,7 @@ public class Mobil {
 
     public void setKecepatan(int i){
         kecepatan = i;
+        rubahKecepatan(i);
     }
     
     public void setWaktu(double w) {
@@ -27,6 +28,10 @@ public class Mobil {
 
     private double rubahSekon(double waktuSekon) {
         return waktuSekon * 3600;
+    }
+
+    private double rubahKecepatan(int kecepatanMPerS) {
+        return kecepatanMPerS / 3.6;
     }
 
     public void displayMessage(){
