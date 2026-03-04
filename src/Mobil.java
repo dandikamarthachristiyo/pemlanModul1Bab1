@@ -39,10 +39,13 @@ public class Mobil {
     }
 
     public void displayMessage(){
-        System.out.println("Mobil anda adalah bermerek"+manufaktur);
-        System.out.println("mempunyai nomor plat "+noPlat);
-        System.out.println("serta memililki warna "+warna);
-        System.out.println("dan mampu menempuh kecepatan "+kecepatan);
-        System.out.println("dengan waktu perjalan " + waktu + " jam");
+        System.out.print("Mobil anda adalah bermerek "+manufaktur);
+        System.out.print(", mempunyai nomor plat "+noPlat);
+        System.out.print(" serta memililki warna "+warna);
+        System.out.print(" dan mampu menempuh kecepatan "+kecepatan + " km/jam");
+        System.out.print(" dengan waktu perjalanan: " + waktu + " jam");
+        System.out.print(" atau " + (waktu * 3600) + " detik.\n");
+        System.out.print("Kecepatan dalam m/s adalah " + (kecepatan / 3.6)  + " m/s\n");
+        System.out.println("Jarak yang dapat ditempuh oleh mobil tersebut: " + (hitungJarak() * 1000) + " meter atau " + hitungJarak() + " km");
     }
 }
