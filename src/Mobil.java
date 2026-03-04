@@ -22,6 +22,11 @@ public class Mobil {
     
     public void setWaktu(double w) {
         waktu = w;
+        rubahSekon(w);
+    }
+
+    private double rubahSekon(double waktuSekon) {
+        return waktuSekon * 3600;
     }
 
     public void displayMessage(){
