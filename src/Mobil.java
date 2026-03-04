@@ -34,6 +34,10 @@ public class Mobil {
         return kecepatanMPerS / 3.6;
     }
 
+    public double hitungJarak() {
+        return kecepatan * waktu;
+    }
+
     public void displayMessage(){
         System.out.println("Mobil anda adalah bermerek"+manufaktur);
         System.out.println("mempunyai nomor plat "+noPlat);
